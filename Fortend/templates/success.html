@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171a20">
+    <title>Success | Account created</title>
+    <style>
+        :root {
+            --background: #f3f5f8;
+            --text: #171a20;
+            --muted: #6d7480;
+            --accent: #2563eb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 20% 20%, rgba(37, 99, 235, 0.09), transparent 28rem),
+                var(--background);
+        }
+
+        main {
+            width: min(100%, 440px);
+            padding: 44px 40px;
+            text-align: center;
+            background: #fff;
+            border: 1px solid #e4e7ec;
+            border-radius: 20px;
+            box-shadow: 0 24px 60px rgba(23, 26, 32, 0.10);
+        }
+
+        .check {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 22px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: #fff;
+            background: var(--accent);
+            font-size: 2rem;
+            box-shadow: 0 12px 28px rgba(37, 99, 235, 0.22);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 2rem;
+            letter-spacing: -0.04em;
+        }
+
+        p {
+            margin: 0 0 26px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        a {
+            display: inline-flex;
+            min-height: 48px;
+            align-items: center;
+            justify-content: center;
+            padding: 0 22px;
+            border-radius: 10px;
+            color: #fff;
+            background: var(--accent);
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        a:hover {
+            background: #1d4ed8;
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 12px;
+            }
+
+            main {
+                padding: 34px 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="check" aria-hidden="true">&#10003;</div>
+        <h1>You're all set</h1>
+        <p>Your account information was submitted successfully.</p>
+        <a href="/">Create another account</a>
+    </main>
+</body>
+</html>
